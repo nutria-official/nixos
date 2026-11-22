@@ -9,6 +9,11 @@
       loadModels = [ "qwen3.5:9b" "gemma4:12b" ];
       openFirewall = true;
       package = pkgs.ollama-vulkan;
+      environmentVariables = {
+        OLLAMA_FLASH_ATTENTION = "1";
+        OLLAMA_KV_CACHE_TYPE = "q8_0";
+        OLLAMA_CONTEXT_LENGTH = "32000";
+      };
     };
     open-webui = {
       enable = true;
