@@ -1,4 +1,5 @@
 {
+  config,
   pkgs,
   ...
 }:
@@ -13,6 +14,7 @@ in
     ../../modules/nixos/unbound.nix
     ../../modules/nixos/ollama.nix
     ../../modules/nixos/searxng.nix
+    ../../modules/nixos/wireguard.nix
   ];
   hardware.graphics.extraPackages = with pkgs; [ intel-media-driver ];
 
@@ -37,14 +39,14 @@ in
       enable = true;
     };
     holesail-server = {
-      holesail-ssh = {
+      holesail-wireguard = {
         enable = true;
-        port = ssh_port;
-        implementation = "js";
-        # key = ""; set up with sops after first use 
+        port = 51820; #wireguard
+        implementation = "cpp";
+        key-file = config.sops.secrets."holesail".path;
         public = false;
-        user = "server";
-        group = "wheel";
+        user = "holesail";
+        group = "holesail";
         log = false;
       };
     };
