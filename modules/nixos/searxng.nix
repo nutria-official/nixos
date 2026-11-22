@@ -65,7 +65,7 @@
         "mozhi".disabled = true;
         "mymemory translated".disabled = true;
         "bing".disabled = true;
-        "brave".disabled = false;
+        "brave".disabled = true;
         "duckduckgo".disabled = false;
         "google".disabled = true;
         "google cse".disabled = true;
