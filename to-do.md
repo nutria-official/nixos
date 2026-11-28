@@ -1,6 +1,11 @@
 # To-do - unordered
 1. Add impermanence.
-3. Add disko - only impermanence
-16. Github private key declarative
-19. Devenv.sh
-22. Replace all RSA keys with post quantum algorithms.
+2. Add disko - only impermanence
+3. Replace all RSA keys with post quantum algorithms.
+4. Devenv.sh
+5. secretspec
+6. Flake parts - dedendric pattern
+7. Import modules recursivly
+8. Nixbits
+
+
