@@ -52,6 +52,9 @@
     seahorse = {
       enable = true;
     };
+    dconf = {
+      enable = true; # for easyeffects
+    };
   };
 
   hardware = {

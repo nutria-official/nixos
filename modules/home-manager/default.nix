@@ -7,5 +7,6 @@
     ./zsh/zsh.nix
     ./environment/mango.nix
     ./comma.nix
+    ./easyeffects.nix
   ];
 }
