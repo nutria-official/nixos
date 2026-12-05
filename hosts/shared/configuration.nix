@@ -39,6 +39,15 @@
     };
   };
 
+  virtualisation = {
+    podman = {
+      enable = true;
+    };
+    containers = {
+      enable = true;
+    };
+  };
+
   programs = {
     steam = {
       enable = true;
