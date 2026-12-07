@@ -40,6 +40,10 @@
         "title:Firefox,scroller_proportion:0.9"
       ];
 
+      monitor_rule = [
+        "name:HDMI-A-3,width:2560,height:1440,refresh:144,x:0,y:0,scale:1,primary:1"
+      ];
+
       key_mode = let ipc = "noctalia msg"; in {
         default.bind = [
           "SUPER,R,spawn,${ipc} panel-toggle launcher"
