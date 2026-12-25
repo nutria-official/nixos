@@ -89,7 +89,14 @@
       comic-mono
       corefonts
       nerd-fonts.symbols-only
+      noto-fonts
+      noto-fonts-cjk-sans
+      noto-fonts-color-emoji
     ];
+    fontconfig.defaultFonts.emoji = [
+    "Noto Color Emoji"
+  ];
+
   };
   xdg = {
     portal = {
