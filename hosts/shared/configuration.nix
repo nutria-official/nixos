@@ -4,7 +4,19 @@
   ...
 }:
 
+let
+  skipMetaCheck = drv: drv.overridePythonAttrs (_: {
+    dontCheckPythonMetadata = true;
+  });
+in
+
 {
+  nixpkgs.overlays = [
+    (final: prev: {
+      proton-vpn = skipMetaCheck prev.proton-vpn;
+      nitrokey-app2 = skipMetaCheck prev.nitrokey-app2;
+    })
+  ];
 
   imports = [
     ./boot.nix

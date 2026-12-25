@@ -1,5 +1,4 @@
-{config, pkgs, ... }:
-
+{ pkgs, ... }:
 {
   imports = [
     ../../modules/home-manager/default.nix
@@ -11,6 +10,7 @@
     homeDirectory = "/home/jonathan";
     stateVersion = "25.05";
     packages = with pkgs; [
+      amberol
       cinny-desktop
       moonlight-qt
       nitrokey-app2
