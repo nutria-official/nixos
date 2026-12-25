@@ -39,6 +39,15 @@
     };
   };
 
+  virtualisation = {
+    podman = {
+      enable = true;
+    };
+    containers = {
+      enable = true;
+    };
+  };
+
   programs = {
     steam = {
       enable = true;
@@ -51,6 +60,9 @@
     };
     seahorse = {
       enable = true;
+    };
+    dconf = {
+      enable = true; # for easyeffects
     };
   };
 
