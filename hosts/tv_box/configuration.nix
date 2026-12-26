@@ -32,6 +32,8 @@
     };
   };
 
+  networking.hostName = "tvbox";
+
   programs = {
    kde-pim.enable = false;  
   };
@@ -47,6 +49,7 @@
     moonlight-qt
     jellyfin-desktop
     brave-origin
+    proton-vpn
   ];
 
   environment.plasma6.excludePackages = with pkgs.kdePackages; [
