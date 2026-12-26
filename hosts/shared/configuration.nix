@@ -102,7 +102,7 @@ in
   environment = {
     systemPackages = with pkgs; [
       sops
-      wget
+      neovim
     ];
     variables = {
       EDITOR = "nvim";

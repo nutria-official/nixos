@@ -102,6 +102,13 @@
             { home-manager.extraSpecialArgs = { host = "server"; }; }
           ];
         };
+        tv_box = nixosSystem {
+          inherit system;
+          modules = sharedModules ++ [
+            ./hosts/tv_box/configuration.nix
+            { home-manager.extraSpecialArgs = { host = "tv_box"; }; }
+          ];
+        };
       };
     };
 }
