@@ -7,6 +7,8 @@
     };
     networkmanager = {
       enable = true;
+      wifi.scanRandMacAddress = true;
+      wifi.macAddress = "random";
     };
   };
   nix = {
